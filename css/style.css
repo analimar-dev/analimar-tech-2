@@ -1,0 +1,262 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Manrope", Arial, sans-serif;
+    background: #ffffff;
+    color: #101d36;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    width: 100%;
+    min-height: 120px;
+    background: linear-gradient(
+        110deg,
+        #ffffff 0%,
+        #fbfcff 65%,
+        #f2f6fc 100%
+    );
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 1000;
+}
+
+.cabecalho-container {
+    width: 100%;
+    max-width: 1600px;
+    min-height: 120px;
+    margin: 0 auto;
+    padding: 16px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 44px;
+}
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    text-decoration: none;
+}
+
+.logo img {
+    display: block;
+    width: 255px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* NAVEGAÇÃO */
+
+.menu-navegacao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    gap: 64px;
+    margin: 0 15px;
+}
+
+.menu-navegacao a {
+    color: #101d36;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.menu-navegacao a:hover {
+    color: #5276a9;
+    transform: translateY(-3px);
+}
+
+/* BOTÃO WHATSAPP */
+
+.botao-whatsapp {
+    min-height: 56px;
+    padding: 0 29px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: #101d36;
+    color: #ffffff;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.botao-whatsapp:hover {
+    background: #315987;
+    color: #ffffff;
+    transform: translateY(-3px) scale(1.04);
+    box-shadow: 0 9px 22px rgba(16, 29, 54, 0.17);
+}
+
+.icone-whatsapp {
+    width: 25px;
+    height: 25px;
+    display: block;
+    flex-shrink: 0;
+}
+
+/* MENU HAMBÚRGUER */
+
+.menu-hamburguer {
+    display: none;
+    width: 36px;
+    height: 36px;
+    padding: 5px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+}
+
+.menu-hamburguer span {
+    display: block;
+    width: 27px;
+    height: 2px;
+    background: #101d36;
+    border-radius: 2px;
+    transition: 0.3s ease;
+}
+
+/* TELAS MENORES */
+
+@media (max-width: 1350px) {
+    .cabecalho-container {
+        gap: 25px;
+        padding-left: 3%;
+        padding-right: 3%;
+    }
+
+    .logo img {
+        width: 215px;
+    }
+
+    .menu-navegacao {
+        gap: 36px;
+    }
+
+    .menu-navegacao a {
+        font-size: 16px;
+    }
+
+    .botao-whatsapp {
+        padding: 0 21px;
+        font-size: 14px;
+    }
+}
+
+/* TABLETS E CELULARES */
+
+@media (max-width: 850px) {
+    .cabecalho,
+    .cabecalho-container {
+        min-height: 82px;
+    }
+
+    .cabecalho-container {
+        padding: 12px 5%;
+        gap: 14px;
+    }
+
+    .logo img {
+        width: 175px;
+    }
+
+    .menu-hamburguer {
+        display: flex;
+        order: 3;
+    }
+
+    .botao-whatsapp {
+        margin-left: auto;
+        min-height: 46px;
+        padding: 0 17px;
+        font-size: 13px;
+        gap: 8px;
+    }
+
+    .icone-whatsapp {
+        width: 21px;
+        height: 21px;
+    }
+
+    .menu-navegacao {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        margin: 0;
+        padding: 26px 5%;
+        background: #ffffff;
+        box-shadow: 0 10px 20px rgba(16, 29, 54, 0.08);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .menu-navegacao.ativo {
+        display: flex;
+    }
+
+    .menu-navegacao a {
+        font-size: 17px;
+    }
+}
+
+/* CELULARES PEQUENOS */
+
+@media (max-width: 480px) {
+    .logo img {
+        width: 135px;
+    }
+
+    .botao-whatsapp {
+        min-height: 42px;
+        padding: 0 12px;
+        font-size: 12px;
+    }
+
+    .icone-whatsapp {
+        width: 19px;
+        height: 19px;
+    }
+
+    .menu-hamburguer {
+        width: 31px;
+        padding: 3px;
+    }
+}
