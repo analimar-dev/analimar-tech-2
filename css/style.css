@@ -75,9 +75,9 @@ body {
 
 .menu-navegacao a {
     color: #101d36;
-    font-size: 18px;
+    font-size: 20px;
     font-weight: 600;
-    letter-spacing: 0.2px;
+    letter-spacing: 0.1px;
     text-decoration: none;
     white-space: nowrap;
     transition:
@@ -169,7 +169,7 @@ body {
     }
 
     .menu-navegacao a {
-        font-size: 16px;
+        font-size: 18px;
     }
 
     .botao-whatsapp {
@@ -233,7 +233,7 @@ body {
     }
 
     .menu-navegacao a {
-        font-size: 17px;
+        font-size: 18px;
     }
 }
 
